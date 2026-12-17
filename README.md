@@ -1,12 +1,28 @@
-# 🎄 圣诞记忆树 · Christmas Memory Tree
+<h1 align="center">🎄 圣诞记忆树 · Christmas Memory Tree</h1>
 
-把照片挂在会随音乐闪烁的圣诞树上。双手比心，树上的星光汇成爱心，照片便开始随机放映。写好祝福后，可以把照片、音乐和动画一起存成一张 HTML 贺卡。
+<p align="center">让每一段回忆，在星光中闪耀。<br>双手比心，星光汇成爱心，回忆开始放映。</p>
 
-**[打开单文件下载页](release/Christmas-Tree.html)** · [制作贺卡](#制作贺卡) · [手势玩法](#手势玩法) · [本地运行与部署](#本地运行与部署)
+<p align="center">
+  <a href="release/Christmas-Tree.html"><strong>下载单文件版</strong></a> ·
+  <a href="#第一次打开">快速开始</a> ·
+  <a href="#制作贺卡">制作贺卡</a> ·
+  <a href="#手势玩法">手势玩法</a> ·
+  <a href="#本地运行与部署">部署</a>
+</p>
+
+| 粉晶 · Pink Crystal | 香槟金 · Champagne Gold |
+| :---: | :---: |
+| ![粉晶圣诞树，玫红装饰球与粉色礼盒](docs/images/pink-crystal.webp) | ![香槟金圣诞树，金色星顶与暖金灯带](docs/images/champagne-gold.webp) |
+| **经典绿 · Classic Christmas** | **冰雪蓝 · Snowy Dream Blue** |
+| ![经典绿圣诞树，红金装饰球与彩色礼盒](docs/images/classic-christmas.webp) | ![冰雪蓝圣诞树，银白星顶与宝蓝装饰球](docs/images/snowy-dream-blue.webp) |
+
+<p align="center"><sub>四款主题实机截图 · 在「调校 → 主题」里挑选，或开启手势后比个 ✌️ 随机换色。</sub></p>
+
+**一个 HTML 文件就能体验。** 20,000 个粒子随音乐闪烁，树上最多挂 50 张照片。把照片、音乐和祝福一起导出，朋友收到后也能离线打开。
 
 ## 第一次打开
 
-1. 点击上方「打开单文件下载页」，在 GitHub 文件页点击右上方的 **Download raw file** 下载按钮。文件较大，GitHub 可能不显示预览。
+1. 点击上方「下载单文件版」，在 GitHub 文件页点击右上方的 **Download raw file** 下载按钮。文件较大，GitHub 可能不显示预览。
 2. 找到下载的 **Christmas-Tree.html**。如果下载的是整个仓库的 ZIP，先解压，再进入 **release** 文件夹。
 3. 双击打开。如果显示源代码，右键选择「打开方式」，使用电脑上的新版 Chrome 或 Edge。
 4. 看到圣诞树后，点「播放音乐」听铃音，点「散开」看星海。页面内的「使用说明」随时可以打开。
@@ -87,6 +103,6 @@ npm test
 
 ## 许可与致谢
 
-本项目原创部分尚未指定开源许可证。Three.js 使用 MIT，MediaPipe Tasks Vision 使用 Apache-2.0。第三方组件、模型来源及许可文本见 [第三方声明](THIRD_PARTY_NOTICES.md)。用户导入的照片和音乐由各自权利人持有。
+项目采用 [MIT 许可证](https://github.com/VenusHuang-coder/Christmas-memory-tree/blob/main/LICENSE)。Three.js 使用 MIT，MediaPipe Tasks Vision 使用 Apache-2.0。第三方组件、模型来源及许可文本见 [第三方声明](THIRD_PARTY_NOTICES.md)。用户导入的照片和音乐由各自权利人持有。
 
 创意参考 [lecrix/my-christmas](https://github.com/lecrix/my-christmas)。
