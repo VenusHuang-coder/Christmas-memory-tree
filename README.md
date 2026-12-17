@@ -145,6 +145,8 @@ npm test
 
 ## ❤️许可与致谢
 
-项目采用 [MIT 许可证](https://github.com/VenusHuang-coder/Christmas-memory-tree/blob/main/LICENSE)。Three.js 使用 MIT，MediaPipe Tasks Vision 使用 Apache-2.0。第三方组件、模型来源及许可文本见 [第三方声明](THIRD_PARTY_NOTICES.md)。用户导入的照片和音乐由各自权利人持有。
+项目采用 [MIT 许可证](https://github.com/VenusHuang-coder/Christmas-memory-tree/blob/main/LICENSE)。
+Three.js 使用 MIT，MediaPipe Tasks Vision 使用 Apache-2.0。第三方组件、模型来源及许可文本见 [第三方声明](THIRD_PARTY_NOTICES.md)。
+用户导入的照片和音乐由各自权利人持有。
 
 创意参考 [lecrix/my-christmas](https://github.com/lecrix/my-christmas)。
