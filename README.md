@@ -1,6 +1,6 @@
 <h1 align="center">🎄 圣诞记忆树 · Christmas Memory Tree</h1>
 
-<p align="center">把照片挂上树，配一首你们都喜欢的歌。<br>双手比心，星光汇成爱心，回忆开始放映。</p>
+<p align="center">圣诞照片树，配一首你们都喜欢的歌。<br>双手比心，星光汇成爱心，回忆开始放映。</p>
 
 <p align="center">
   <a href="release/Christmas-Tree.html"><strong>下载单文件版（约 24 MB）</strong></a> ·
